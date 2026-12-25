@@ -1,0 +1,6 @@
+notebook
+numpy
+scikit-learn
+matplotlib
+pillow
+tensorflow
